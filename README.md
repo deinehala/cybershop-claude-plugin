@@ -12,7 +12,7 @@ Plan a Tesla service visit with CyberShop, an independent repair shop serving Ir
 ## What is inside
 
 - **One skill, `prepare-service-visit`.** It tells Claude how to compare services and build a visit checklist.
-- **One connector, `https://mcp.cybershop.la/mcp`.** It has five read-only tools: list services, get service details, get a service request link, get contact information, and get the Service Mode video. No account or sign-in is needed.
+- **One connector, CyberShop.** It runs on CyberShop's own server, mcp.cybershop.la, and has five read-only tools: list services, get service details, get a service request link, get contact information, and get the Service Mode video. No account or sign-in is needed.
 
 After you add the plugin in Claude, open its Connectors tab and connect CyberShop.
 
@@ -26,6 +26,6 @@ Claude sends the connector a tool name and, for some calls, a service category s
 
 ## Help
 
-[Setup and help](https://cybershop.la/claude-connector/) · [Privacy notice](https://cybershop.la/privacy/) · (818) 324-2624
+[Setup](https://cybershop.la/claude-connector/) · [Support](https://cybershop.la/claude-connector/#support) · [Privacy notice](https://cybershop.la/privacy/) · (818) 324-2624
 
 CyberShop is an independent repair shop. It is not affiliated with Tesla, Inc. or Anthropic.

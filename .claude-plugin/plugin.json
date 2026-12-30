@@ -1,0 +1,14 @@
+{
+  "name": "cybershop",
+  "displayName": "CyberShop",
+  "version": "1.0.0",
+  "description": "Compare Tesla repair services at CyberShop, an independent shop in Orange County, California, prepare for a visit, and get the right request page and contact details.",
+  "author": {
+    "name": "CyberShop",
+    "url": "https://cybershop.la/"
+  },
+  "homepage": "https://cybershop.la/claude-connector/",
+  "privacyPolicyUrl": "https://cybershop.la/privacy/",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["automotive", "repair", "collision", "inspection", "service"]
+}
